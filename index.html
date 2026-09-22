@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<meta name="theme-color" content="#C9A866">
+<meta name="theme-color" content="#071E52">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Labu Khata">
-<title>হিসাব খাতা</title>
+<meta name="apple-mobile-web-app-title" content="অর্থবন্ধু">
+<title>অর্থবন্ধু — আয়-ব্যয়ের সহজ সমাধান</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#F6F1E3; --paper-dark:#EFE7D3; --ink:#20261F; --ink-soft:#4B5347;
-    --green:#0E4B3A; --green-deep:#0A3A2D; --maroon:#8C3A3A; --gold:#A9762E;
-    --hdr:#C9A866; --hdr-ink:#16324F;
-    --line:#D9CFB6; --card:#FCFAF2; --shadow:0 1px 0 rgba(32,38,31,0.06);
+    --paper:#F5F8FA; --paper-dark:#EAF4F8; --ink:#14213D; --ink-soft:#5D6B7A;
+    --green:#20C978; --green-deep:#123B5D; --maroon:#C94F4F; --gold:#F7C843;
+    --hdr:#071E52; --hdr-ink:#FFFFFF;
+    --line:#D8E2EA; --card:#FFFFFF; --shadow:0 2px 8px rgba(7,30,82,0.06);
     --warn:#B2554F; --warn-bg:#F6E3DF;
   }
   *{box-sizing:border-box;}
@@ -24,7 +24,7 @@
   .app{max-width:520px;margin:0 auto;min-height:100vh;
     background:repeating-linear-gradient(var(--paper) 0px, var(--paper) 37px, var(--line) 38px);
     background-color:var(--paper);padding-bottom:90px;position:relative;}
-  header.cover{background:var(--hdr);color:var(--hdr-ink);padding:20px 20px 18px;position:relative;overflow:hidden;}
+  header.cover{background:var(--hdr);color:var(--hdr-ink);padding:20px 20px 18px;position:relative;overflow:hidden;border-bottom:4px solid var(--green);}
   header.cover::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 10px);pointer-events:none;}
   .cover-top{display:flex;align-items:flex-start;gap:12px;position:relative;z-index:1;}
   .cover-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid rgba(22,50,79,0.45);flex:0 0 auto;}
@@ -244,6 +244,22 @@
   .np-box{border:1px dashed var(--line);border-radius:9px;padding:12px;margin-bottom:12px;background:#fff;}
   .attach-item{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);}
   .attach-item img{width:56px;height:56px;object-fit:cover;border-radius:8px;border:1px solid var(--line);}
+
+  .ab-logo{width:48px;height:48px;border-radius:14px;object-fit:cover;border:2px solid var(--gold);background:var(--hdr);flex:0 0 auto;}
+  .ab-tagline{font-size:11px;color:#BFD2E0;margin-top:3px;line-height:1.35;}
+  .daily-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px;margin-bottom:13px;box-shadow:var(--shadow);}
+  .daily-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.daily-head h2{margin:0!important}.daily-total{font-family:'Noto Serif Bengali',serif;font-size:20px;font-weight:700;color:var(--maroon)}
+  .daily-grid{display:flex;gap:8px}.daily-stat{flex:1;background:var(--paper-dark);border-radius:8px;text-align:center;padding:9px 5px}.daily-stat .v{display:block;font-family:'Noto Serif Bengali',serif;font-weight:700;font-size:15px;margin-top:3px}.daily-stat .k{font-size:10.5px;color:var(--ink-soft)}
+  .daily-bars{height:62px;display:flex;align-items:flex-end;gap:6px;margin:12px 4px 3px}.daily-bars i{display:block;flex:1;min-height:5px;border-radius:4px 4px 0 0;background:var(--green)}.daily-bars i:nth-child(even){background:var(--gold)}.daily-bars i:last-child{background:var(--maroon)}
+  .month-close-card{background:#fffdf1;border:1px solid #ead88a;border-radius:10px;padding:15px;margin-bottom:13px}.month-close-card h2{margin:0 0 7px!important;color:#76570d}.month-close-card p{font-size:12px;color:var(--ink-soft);line-height:1.55;margin:0 0 10px}.close-status{font-size:12px;color:var(--green-deep);font-weight:700;margin-top:8px}.archive-item{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);font-size:12px}.archive-item:last-child{border-bottom:0}.archive-item button{background:var(--green);color:#fff;border-radius:6px;padding:5px 8px;font-size:11px}
+
+  header.cover{background:linear-gradient(135deg,#061943 0%,#0B2C68 58%,#123B5D 100%);}
+  header.cover::after{opacity:.28;}
+  .cover-avatar{background:#FFFFFF!important;color:#071E52!important;border:2px solid #F7C843!important;box-shadow:0 2px 8px rgba(0,0,0,.28);}
+  .cover-info .ci-name{font-size:16px!important;font-weight:800!important;color:#FFFFFF!important;text-shadow:0 1px 3px rgba(0,0,0,.55);}
+  .cover-info .ci-phone,.cover-info .ci-addr{color:#F4F8FC!important;text-shadow:0 1px 2px rgba(0,0,0,.45);}
+  .ab-tagline{color:#EAF4FF!important;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.5);}
+  .profile-photo-fixed-note{font-size:11px;color:var(--green-deep);margin-top:7px;line-height:1.45;}
 </style>
 </head>
 <body>
@@ -294,7 +310,7 @@
       <div class="cover-info">
         <p class="ci-name" id="coverName">নাম যোগ করুন</p>
         <p class="ci-phone" id="coverPhone"></p>
-        <p class="ci-addr" id="coverAddr"></p>
+        <p class="ci-addr" id="coverAddr"></p><p class="ab-tagline">আয়-ব্যয়ের সহজ সমাধান, হাতের মুঠোয়।</p>
       </div>
       <div class="cover-right">
         <button type="button" class="menu-btn" id="menuBtn" title="মেনু">⋮</button>
@@ -349,6 +365,12 @@
           <button class="btn warn" id="deleteEntryBtn" data-i18n="delE">এন্ট্রি মুছে ফেলুন</button>
         </div>
       </div>
+      <div class="daily-card" id="dailySummaryCard">
+        <div class="daily-head"><h2><span class="dot"></span>আজকের সারাংশ</h2><div class="daily-total" id="dailyExpenseTotal">৳ ০</div></div>
+        <div class="daily-grid"><div class="daily-stat"><span class="k">আজকের আয়</span><span class="v" id="dailyIncomeTotal">৳ ০</span></div><div class="daily-stat"><span class="k">এন্ট্রি</span><span class="v" id="dailyEntryCount">০</span></div><div class="daily-stat"><span class="k">সবচেয়ে বেশি</span><span class="v" id="dailyTopCategory">—</span></div></div>
+        <div class="daily-bars" id="dailyBars" aria-label="গত ৭ দিনের খরচ"></div><div class="hint" style="display:flex;justify-content:space-between;margin:0"><span>গত ৬ দিন</span><span>আজ</span></div>
+      </div>
+      <div class="month-close-card"><h2><span class="dot"></span>মাসের হিসাব</h2><p>মাস close করলে পুরোনো entry মুছে যাবে না। এটি archive-এ থাকবে এবং পরের মাসে নতুন হিসাব আলাদা করে শুরু হবে।</p><button type="button" class="btn small" id="monthCloseBtn">মাস close করুন</button><div id="monthCloseStatus" class="close-status"></div></div>
       <div class="card">
         <h2><span class="dot"></span><span data-i18n="recent">সাম্প্রতিক এন্ট্রি</span></h2>
         <div class="entry-list" id="recentList"></div>
@@ -461,6 +483,7 @@
           <div class="box net"><div class="k" data-i18n="tExp">মোট খরচ</div><div class="v" id="tExpense">৳ ০</div></div>
         </div>
       </div>
+      <div class="card"><h2><span class="dot"></span>পূর্বের মাসের archive</h2><div class="hint" style="margin:0 0 8px">Close করা মাসের হিসাব এখানে read-only হিসেবে দেখা যাবে।</div><div id="monthArchiveList"></div></div>
       <div class="card">
         <h2><span class="dot"></span><span data-i18n="budgetT">খাতভিত্তিক বাজেট নির্ধারণ</span></h2>
         <div class="row2">
@@ -651,6 +674,9 @@
   </main>
 </div>
 
+<!-- অর্থবন্ধু মাস close confirmation -->
+<div class="modal-backdrop" id="monthCloseBackdrop"><div class="modal-sheet"><h2>মাসের হিসাব close করুন</h2><p class="sub">পুরোনো data মুছবে না; archive-এ read-only হিসেবে থাকবে।</p><div id="monthClosePreview" class="storage-note"></div><div class="btn-row"><button class="btn" id="confirmMonthCloseBtn">Archive করে নতুন মাস শুরু করুন</button><button class="btn ghost" id="cancelMonthCloseBtn">বাতিল</button></div></div></div>
+
 <!-- ===== নোট এডিটর (পূর্ণ পাতা) ===== -->
 <div class="ed-wrap" id="edWrap">
   <div class="ed-top">
@@ -715,7 +741,7 @@
     <div class="photo-picker">
       <div class="preview placeholder" id="profilePhotoPreview">?</div>
       <label class="btn ghost" for="profilePhotoInput" data-i18n="pickPh">ছবি বাছাই করো</label>
-      <input type="file" id="profilePhotoInput" accept="image/*" style="display:none;">
+      <input type="file" id="profilePhotoInput" accept="image/*" style="display:none;"><div id="profilePhotoFixedNote" class="profile-photo-fixed-note"></div>
     </div>
     <div class="field"><label data-i18n="pmName">নাম</label><input type="text" id="profileNameInput" data-i18n-ph="pmNamePh" placeholder="যেমনঃ রাকিব হাসান"></div>
     <div class="field"><label data-i18n="pmPhone">মোবাইল নম্বর (ঐচ্ছিক)</label><input type="tel" id="profilePhoneInput" data-i18n-ph="pPhonePh" placeholder="যেমনঃ ০১৭xxxxxxxx"></div>
@@ -969,7 +995,7 @@ psT:['ধার-দেনার হিসাব','Debt Ledger'],
 psTxT:['লেনদেনের বিবরণ','Transaction Details']
 };
 
-const CATEGORIES = ["বাজার/মুদি","বাসা ভাড়া","বিদ্যুৎ বিল","গ্যাস/পানি বিল","যাতায়াত","চিকিৎসা","শিক্ষা","বিনোদন","কেনাকাটা","মোবাইল/ইন্টারনেট","অন্যান্য"];
+const CATEGORIES = ["বিড়ি/সিগারেট","চা/নাস্তা","বাজার/মুদি","বাসা ভাড়া","বিদ্যুৎ বিল","গ্যাস/পানি বিল","যাতায়াত","চিকিৎসা","শিক্ষা","পরিবার","বিনোদন","কেনাকাটা","মোবাইল/ইন্টারনেট","অন্যান্য"];
 const INCOME_SOURCES = ["বেতন","ব্যবসা","ফ্রিল্যান্স","উপহার","বিনিয়োগ","অন্যান্য"];
 const PIE_COLORS = ['#8C3A3A','#A9762E','#0E4B3A','#5B7C99','#7A5C8C','#B2554F','#3E7C59','#C98A3B','#5A4A6E','#6E8C4B','#7A6A56'];
 const BN_MONTHS = ['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'];
@@ -1148,7 +1174,7 @@ function allExpCats(){ return CATEGORIES.concat(customExpCats); }
 function allIncSources(){ return INCOME_SOURCES.concat(customIncCats); }
 
 // ================= PWA =================
-const LOGO_CANDIDATES = ['logo.png','logo.jpg','logo.jpeg','logo.webp'];
+const LOGO_CANDIDATES = ['arthobondhu-logo.png','logo.png','logo.jpg','logo.jpeg','logo.webp'];
 const CONTACT_CANDIDATES = ['contact.png','contact.jpg','contact.jpeg','contact.webp'];
 function makeAppIcon(size){
   try{
@@ -1176,10 +1202,10 @@ function makeAppIcon(size){
 function applyIcons(iconSrc){
   try{
     const manifest = {
-      name: 'Labu Khata', short_name: 'Labu Khata',
+      name: 'অর্থবন্ধু', short_name: 'অর্থবন্ধু',
       description: 'ব্যক্তিগত আয়-ব্যয় ও ধার-দেনার হিসাব',
       start_url: location.href, display: 'standalone',
-      background_color: '#F6F1E3', theme_color: '#C9A866',
+      background_color: '#F5F8FA', theme_color: '#071E52',
       icons: [
         { src: iconSrc, sizes: '192x192', type: 'image/png' },
         { src: iconSrc, sizes: '512x512', type: 'image/png' }
@@ -1234,7 +1260,7 @@ function setupContactPhoto(){
 
 // ================= সব দৃশ্য রিফ্রেশ =================
 function renderAll(){
-  renderHeaderBalance(); renderRecent(); renderFullList();
+  renderHeaderBalance(); renderRecent(); renderFullList(); renderDailySummary(); renderCloseStatus();
   renderDashboard(); renderCategoryBreakdown(); renderBudgetList();
   renderPie(); renderBarChart(); renderReport();
   renderPersons(); renderReminders(); renderDebtTotals();
@@ -1256,13 +1282,14 @@ function goTab(t_){
   const sec = document.getElementById(t_);
   if(sec) sec.classList.add('active');
   document.querySelectorAll('.menu-item').forEach(b=>b.classList.toggle('active', b.dataset.tab===t_));
-  if(t_==='dashboard'){ renderDashboard(); renderCategoryBreakdown(); renderBudgetList(); }
+  if(t_==='dashboard'){ renderDashboard(); renderCategoryBreakdown(); renderBudgetList(); renderMonthArchives(); }
   if(t_==='analysis'){ renderPie(); renderBarChart(); }
   if(t_==='report'){ renderReport(); }
   if(t_==='list'){ renderFullList(); }
   if(t_==='debt'){ renderPersons(); renderReminders(); renderDebtTotals(); }
   if(t_==='notes'){ renderNotes(); }
   if(t_==='settings'){ renderPinStatus(); renderNotePinStatus(); renderCustomCats(); renderDesc(); }
+  if(t_==='entry'){ renderDailySummary(); renderCloseStatus(); }
   closeMenu();
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -1399,6 +1426,9 @@ document.getElementById('saveBtn').addEventListener('click', async ()=>{
   let note = document.getElementById('fNote').value.trim();
 
   if(!amount || amount<=0){ alert(t('aAmt')); fAmountEl.focus(); return; }
+  if(!validateEntryUpdate(date, amount, cat, mode, editingId)){ fAmountEl.focus(); return; }
+  const archives = await getMonthArchives();
+  if(archives.some(a=>a.month===date.slice(0,7))){ alert('এই মাসটি close করা হয়েছে। Archive থেকে দেখা যাবে, নতুন entry যোগ করা যাবে না।'); return; }
 
   const extraNames = [];
   document.querySelectorAll('#extraItemsList .extra-item-row').forEach(row=>{
@@ -2813,6 +2843,17 @@ document.getElementById('notePinRmBtn').addEventListener('click', async ()=>{
 // ================= প্রোফাইল =================
 const profileBackdrop = document.getElementById('profileBackdrop');
 
+
+function updateProfilePhotoLock(){
+  const label=document.querySelector('label[for="profilePhotoInput"]');
+  const input=document.getElementById('profilePhotoInput');
+  const note=document.getElementById('profilePhotoFixedNote');
+  const fixed=!!profile.photo;
+  if(label) label.style.display=fixed?'none':'';
+  if(input) input.disabled=fixed;
+  if(note) note.textContent=fixed?'এই profile photo স্থির রাখা হয়েছে। Header থেকে এটি পরিবর্তন করা যায় না.':'';
+}
+
 function openProfileModal(){
   document.getElementById('profileNameInput').value = profile.name||'';
   document.getElementById('profilePhoneInput').value = profile.phone||'';
@@ -2820,6 +2861,7 @@ function openProfileModal(){
   pendingProfilePhoto = null;
   if(profile.photo) replacePreview('profilePhotoPreview', true, profile.photo, '', 'preview');
   else replacePreview('profilePhotoPreview', false, null, (profile.name||'?').trim().charAt(0)||'?', 'preview');
+  updateProfilePhotoLock();
   profileBackdrop.classList.add('open');
 }
 function closeProfileModal(){ profileBackdrop.classList.remove('open'); }
@@ -2845,6 +2887,7 @@ document.getElementById('profileSaveBtn').addEventListener('click', async ()=>{
   if(pendingProfilePhoto) profile.photo = pendingProfilePhoto;
   await sset('profile', profile);
   pendingProfilePhoto = null;
+  updateProfilePhotoLock();
   updateCoverUI();
   renderReport();
   closeProfileModal();
@@ -2886,6 +2929,52 @@ function applyLang(){
   renderPinStatus(); renderNotePinStatus(); renderDesc(); updateCoverUI();
   renderAll(); renderCustomCats();
 }
+
+
+// ================= অর্থবন্ধু আপডেট: দৈনিক সারাংশ ও মাসিক archive =================
+function dayTotal(list, date){ return list.filter(x=>x.date===date).reduce((n,x)=>n+(Number(x.amount)||0),0); }
+function renderDailySummary(){
+  const today=todayStr(); const ex=expenses.filter(x=>x.date===today), inc=incomes.filter(x=>x.date===today);
+  const totalE=ex.reduce((n,x)=>n+(Number(x.amount)||0),0), totalI=inc.reduce((n,x)=>n+(Number(x.amount)||0),0);
+  const byCat={}; ex.forEach(x=>{byCat[x.category]=(byCat[x.category]||0)+(Number(x.amount)||0)});
+  const top=Object.entries(byCat).sort((a,b)=>b[1]-a[1])[0];
+  const set=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v};
+  set('dailyExpenseTotal',fmt(totalE));set('dailyIncomeTotal',fmt(totalI));set('dailyEntryCount',toBn(ex.length+inc.length));set('dailyTopCategory',top?top[0]:'—');
+  const bars=document.getElementById('dailyBars'); if(!bars)return; const vals=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const ds=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());vals.push(dayTotal(expenses,ds))} const mx=Math.max(1,...vals);bars.innerHTML=vals.map(v=>`<i title="${escapeHtml(fmt(v))}" style="height:${Math.max(8,Math.round(v/mx*100))}%"></i>`).join('');
+}
+function closeMonthKey(){return 'hk_month_archive_'+monthStr()}
+async function getMonthArchives(){return (await sget('monthArchives'))||[]}
+async function renderMonthArchives(){
+  const list=await getMonthArchives(), wrap=document.getElementById('monthArchiveList'); if(!wrap)return;
+  if(!list.length){wrap.innerHTML='<div class="empty">এখনও কোনো মাস close করা হয়নি।</div>';return}
+  wrap.innerHTML=list.slice().sort((a,b)=>b.month.localeCompare(a.month)).map(a=>`<div class="archive-item"><span><b>${escapeHtml(monthLabel(a.month))}</b><br><small>খরচ ${escapeHtml(fmt(a.expense))} · আয় ${escapeHtml(fmt(a.income))}</small></span><button data-archive="${a.month}">রিপোর্ট দেখুন</button></div>`).join('');
+  wrap.querySelectorAll('[data-archive]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('repMonth').value=b.dataset.archive;goTab('report');renderReport()}));
+}
+function renderCloseStatus(){const el=document.getElementById('monthCloseStatus');if(!el)return;const current=monthStr();getMonthArchives().then(list=>{const a=list.find(x=>x.month===current);el.textContent=a?'✓ এই মাসটি archive করা আছে':'এই মাস এখনো open আছে';});}
+async function openMonthClose(){
+  const m=monthStr(), ex=expenses.filter(x=>x.date&&x.date.slice(0,7)===m), inc=incomes.filter(x=>x.date&&x.date.slice(0,7)===m); const old=await getMonthArchives();
+  if(old.some(x=>x.month===m)){alert('এই মাস ইতিমধ্যে close করা হয়েছে।');return;}
+  document.getElementById('monthClosePreview').innerHTML='<b>'+escapeHtml(monthLabel(m))+'</b><br>মোট খরচ: <b>'+escapeHtml(fmt(ex.reduce((n,x)=>n+x.amount,0)))+'</b><br>মোট আয়: <b>'+escapeHtml(fmt(inc.reduce((n,x)=>n+x.amount,0)))+'</b><br>Entry: '+toBn(ex.length+inc.length)+'টি';
+  document.getElementById('monthCloseBackdrop').classList.add('open');
+}
+async function confirmMonthClose(){
+  const m=monthStr(), ex=expenses.filter(x=>x.date&&x.date.slice(0,7)===m), inc=incomes.filter(x=>x.date&&x.date.slice(0,7)===m), list=await getMonthArchives();
+  if(list.some(x=>x.month===m)){closeMonthModal();return;}
+  list.push({month:m,expense:ex.reduce((n,x)=>n+x.amount,0),income:inc.reduce((n,x)=>n+x.amount,0),entries:ex.length+inc.length,closedAt:new Date().toISOString(),readOnly:true}); await sset('monthArchives',list); closeMonthModal(); renderCloseStatus(); renderMonthArchives(); alert('মাসটি archive হয়েছে। নতুন মাসের entry এখন আলাদা হিসাব হিসেবে চলবে।');
+}
+function closeMonthModal(){document.getElementById('monthCloseBackdrop').classList.remove('open')}
+function validateEntryUpdate(date, amount, cat, type, currentId){
+  if(date>todayStr()){alert('ভবিষ্যতের তারিখে entry দেওয়া যাবে না।');return false}
+  if(amount>1000000 && !confirm('পরিমাণটি অনেক বেশি। তবুও কি সংরক্ষণ করবেন?'))return false;
+  const pool=type==='expense'?expenses:incomes; const duplicate=pool.some(x=>x.id!==currentId&&x.date===date&&Number(x.amount)===Number(amount)&&(type==='expense'?x.category:x.source)===cat);
+  if(duplicate&&!confirm('একই তারিখ, পরিমাণ ও খাতের entry আগে থেকেই আছে। আবার সংরক্ষণ করবেন?'))return false;
+  return true;
+}
+
+
+const monthCloseBtn = document.getElementById('monthCloseBtn'); if(monthCloseBtn) monthCloseBtn.addEventListener('click',openMonthClose);
+const confirmMonthCloseBtn = document.getElementById('confirmMonthCloseBtn'); if(confirmMonthCloseBtn) confirmMonthCloseBtn.addEventListener('click',confirmMonthClose);
+const cancelMonthCloseBtn = document.getElementById('cancelMonthCloseBtn'); if(cancelMonthCloseBtn) cancelMonthCloseBtn.addEventListener('click',closeMonthModal);
 
 // ================= শুরু =================
 (async function init(){
