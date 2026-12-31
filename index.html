@@ -260,6 +260,77 @@
   .cover-info .ci-phone,.cover-info .ci-addr{color:#F4F8FC!important;text-shadow:0 1px 2px rgba(0,0,0,.45);}
   .ab-tagline{color:#EAF4FF!important;font-weight:600;text-shadow:0 1px 2px rgba(0,0,0,.5);}
   .profile-photo-fixed-note{font-size:11px;color:var(--green-deep);margin-top:7px;line-height:1.45;}
+
+  /* ===== আমলনামা ===== */
+  .am-row{display:flex;align-items:center;gap:10px;width:100%;padding:11px 4px;border:none;border-bottom:1px solid var(--line);background:transparent;text-align:left;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;}
+  .am-row .nm{flex:1;}
+  .am-box{width:28px;height:28px;border-radius:8px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;flex:0 0 auto;}
+  .am-row.on .am-box{background:var(--green);border-color:var(--green);}
+  .am-row.sin.on .am-box{background:var(--maroon);border-color:var(--maroon);}
+  .am-group{font-size:12.5px;font-weight:700;color:var(--green-deep);background:var(--paper-dark);padding:7px 8px;border-radius:6px;margin-top:8px;}
+  .am-num{width:64px;padding:7px;text-align:center;border:1px solid var(--line);border-radius:7px;font:inherit;}
+  .am-scroll{overflow-x:auto;}
+  .am-table{border-collapse:collapse;font-size:11.5px;}
+  .am-table th,.am-table td{border:1px solid #9aa7b4;text-align:center;min-width:22px;height:24px;padding:1px 2px;}
+  .am-table th.nm,.am-table td.nm{position:sticky;left:0;background:#fff;text-align:left;min-width:118px;max-width:140px;padding:2px 5px;}
+  #amalPrint{display:none;}
+  @media print{
+    body.print-amal>*{display:none!important;}
+    body.print-amal>#amalPrint{display:block!important;}
+    #amalPrint{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    #amalPrint h2{text-align:center;margin:0 0 8px;font-size:17px;}
+    #amalPrint .am-table{width:100%;font-size:9px;}
+    #amalPrint .am-table th,#amalPrint .am-table td{min-width:0;height:19px;}
+    #amalPrint .am-table .nm{position:static;min-width:105px;}
+  }
+
+  /* ===== ধার-দেনা খাতা ===== */
+  .dk-top{display:flex;gap:8px;margin-bottom:10px;}
+  .dk-top input{flex:1;min-width:0;border:none;border-radius:24px;background:#fff;padding:12px 16px;font:inherit;}
+  .dk-round{width:44px;height:44px;border:none;border-radius:50%;background:#fff;font-size:20px;cursor:pointer;flex:0 0 auto;}
+  .chip.on{background:var(--green);color:#fff;}
+  .quick-chips[hidden],.dk-keys[hidden],.dk-menu[hidden]{display:none;}
+  .dk-r{color:#B91818;} .dk-g{color:#128A4A;}
+  .dk-line{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 2px;}
+  .dk-person{display:flex;align-items:center;gap:12px;width:100%;padding:12px;margin-bottom:6px;border:none;border-radius:10px;background:#fff;font:inherit;color:var(--ink);text-align:left;cursor:pointer;}
+  .dk-person .nm,.dk-head .nm{flex:1;min-width:0;} .dk-person small,.dk-head small,.dk-bar small,.dk-table small{display:block;color:var(--ink-soft);}
+  .dk-av{width:44px;height:44px;border-radius:50%;background:#D5F8D5;color:#123;display:inline-flex;align-items:center;justify-content:center;font-weight:600;object-fit:cover;flex:0 0 auto;}
+  .dk-new{position:sticky;bottom:16px;display:block;margin:30px 0 0 auto;border:none;border-radius:30px;background:#B91818;color:#fff;font:inherit;font-weight:700;padding:14px 20px;cursor:pointer;}
+  .dk{position:fixed;inset:0;max-width:520px;margin:0 auto;background:#fff;z-index:40;overflow-y:auto;display:none;} .dk.open{display:block;}
+  .dk-head{display:flex;align-items:center;gap:10px;padding:12px;border-bottom:1px solid var(--line);}
+  .dk-back{background:none;border:none;font-size:24px;cursor:pointer;color:var(--ink);padding:0 6px;}
+  .dk-menu{position:absolute;right:10px;top:60px;background:#fff;border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.2);z-index:2;}
+  .dk-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);}
+  .dk-pad{padding:14px;}
+  .dk-pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);border-radius:24px;background:#F2F5F8;padding:8px 12px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;}
+  .dk-pill input[type=date]{border:none;background:transparent;font:inherit;width:118px;}
+  .dk-wide{width:100%;padding:13px;} .dk-pill:disabled{opacity:.45;}
+  .btn-row .dk-pill{flex:1;border-color:#B91818;background:#fff;padding:12px;}
+  .dk-amt{flex:1;min-width:0;font-size:12px;color:var(--ink-soft);margin-bottom:11px;}
+  .dk-amt input{width:100%;padding:13px;border:1px solid #888;border-radius:9px;font-size:17px;}
+  .dk-amt input:focus{outline:2px solid #B91818;}
+  .dk-chips{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;}
+  .dk-thumb{width:70px;height:70px;object-fit:cover;border-radius:8px;margin-top:8px;}
+  .dk-ok{width:100%;margin-top:12px;border:none;border-radius:30px;background:#B91818;color:#fff;font:inherit;font-weight:700;font-size:17px;padding:14px;cursor:pointer;} .dk-ok:disabled{opacity:.2;}
+  .dk-keys{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:50px;border-top:1px solid var(--line);}
+  .dk-keys button{border:none;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;font-size:20px;}
+  .dk-keys .tall{grid-row:span 2;background:#FDE8E8;} .dk-keys .eq{grid-column:4;grid-row:5;background:#FDE8E8;}
+  .dk-receipt{background:#F5F5F5;border-radius:14px;padding:16px;} .dk-receipt h3{text-align:center;font-size:16px;}
+  .dk-tick{width:58px;height:58px;margin:0 auto;border-radius:50%;background:#109150;color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center;}
+  .dk-share{display:flex;justify-content:space-around;margin:6px 0 12px;} .dk-share button{border:none;background:none;font:inherit;font-size:13px;cursor:pointer;}
+  .dk-info{display:flex;gap:8px;background:#E8F4FD;padding:12px;margin-top:10px;font-size:13px;border-radius:8px;} .dk-info button{border:none;background:none;}
+  .dk-table{width:100%;border-collapse:collapse;font-size:13px;}
+  .dk-table th,.dk-table td{padding:10px 6px;border-bottom:2px solid #ddd;text-align:right;vertical-align:middle;}
+  .dk-table th:first-child,.dk-table td:first-child{text-align:left;}
+  .dk-table td.give{background:#FFF0F0;}
+  .dk-chip{display:inline-block;margin-top:6px;background:#F1F1F1;border-radius:20px;padding:3px 10px;font-size:11.5px;}
+  #settings .card.acc>h2{margin:0;cursor:pointer;}
+  #settings .card.acc>h2::after{content:"▾";margin-left:auto;}
+  #settings .card.acc.open>h2{margin-bottom:11px;}
+  #settings .card.acc.open>h2::after{content:"▴";}
+  #settings .card.acc:not(.open)>*:not(h2){display:none!important;}
+  .ny-banner{display:flex;justify-content:center;gap:10px;background:linear-gradient(135deg,#071E52,#123B5D);color:#F7C843;border-radius:10px;padding:16px 10px;margin-bottom:13px;font-size:19px;}
+  .ny-banner[hidden]{display:none;}
 </style>
 </head>
 <body>
@@ -296,6 +367,7 @@
   <button class="menu-item" data-tab="list"><span class="mi-ico">📋</span><span data-i18n="mList">তালিকা</span></button>
   <button class="menu-item" data-tab="debt"><span class="mi-ico">🤝</span><span data-i18n="mDebt">ধার-দেনা</span></button>
   <button class="menu-item" data-tab="notes"><span class="mi-ico">📝</span><span data-i18n="mNote">নোট</span></button>
+  <button class="menu-item" data-tab="amal"><span class="mi-ico">🕌</span><span data-i18n="mAmal">আমলনামা</span></button>
   <button class="menu-item" data-tab="dashboard"><span class="mi-ico">📊</span><span data-i18n="mDash">ড্যাশবোর্ড</span></button>
   <button class="menu-item" data-tab="analysis"><span class="mi-ico">📈</span><span data-i18n="mAna">বিশ্লেষণ</span></button>
   <button class="menu-item" data-tab="report"><span class="mi-ico">🧾</span><span data-i18n="mRep">রিপোর্ট</span></button>
@@ -328,6 +400,7 @@
 
     <!-- ENTRY -->
     <section id="entry" class="active">
+      <div class="ny-banner" id="nyBanner" hidden><span>🎉</span><b>হ্যাপি নিউ ইয়ার ২০২৭</b><span>🎉</span></div>
       <div class="card">
         <h2><span class="dot"></span><span id="formTitle">নতুন এন্ট্রি</span></h2>
         <div id="quickChips" class="quick-chips"></div>
@@ -396,57 +469,11 @@
 
     <!-- DEBT -->
     <section id="debt">
-      <div id="reminderArea"></div>
-      <div class="card">
-        <h2><span class="dot"></span><span data-i18n="debtSum">সর্বমোট ধার-দেনার অবস্থা</span></h2>
-        <div class="summary-grid">
-          <div class="box income"><div class="k" data-i18n="iGet">আমি পাব (মোট)</div><div class="v" id="totalOwedToMe">৳ ০</div></div>
-          <div class="box expense"><div class="k" data-i18n="iGive">আমি দেব (মোট)</div><div class="v" id="totalIOwe">৳ ০</div></div>
-        </div>
-      </div>
-      <div class="card">
-        <h2><span class="dot"></span><span data-i18n="pList">ব্যক্তিভিত্তিক তালিকা</span></h2>
-        <div id="personList"></div>
-      </div>
-      <div class="card">
-        <h2><span class="dot"></span><span data-i18n="addTx">লেনদেন যোগ করুন</span></h2>
-        <div class="field">
-          <label data-i18n="person">ব্যক্তি</label>
-          <select id="txPerson"></select>
-        </div>
-        <div class="btn-row" style="margin-bottom:12px;">
-          <button type="button" class="btn ghost small" id="toggleNewPersonBtn" data-i18n="newP">➕ নতুন ব্যক্তি যোগ করুন</button>
-        </div>
-        <div class="np-box" id="newPersonFields" style="display:none;">
-          <div class="photo-picker">
-            <div class="preview placeholder" id="npPhotoPreview">?</div>
-            <label class="btn ghost" for="npPhotoInput" data-i18n="pickPh">ছবি বাছাই করো</label>
-            <input type="file" id="npPhotoInput" accept="image/*" style="display:none;">
-          </div>
-          <div class="field"><label data-i18n="pName">নাম *</label><input type="text" id="npName" data-i18n-ph="pNamePh" placeholder="যেমনঃ রহিম ভাই"></div>
-          <div class="field"><label data-i18n="pPhone">মোবাইল নম্বর</label><input type="tel" id="npPhone" data-i18n-ph="pPhonePh" placeholder="যেমনঃ ০১৭xxxxxxxx"></div>
-          <div class="field"><label data-i18n="pAddr">ঠিকানা (ঐচ্ছিক)</label><input type="text" id="npAddress" data-i18n-ph="pAddrPh" placeholder="গ্রাম/বাসা"></div>
-          <button type="button" class="btn small" id="saveNewPersonBtn" data-i18n="saveP">ব্যক্তি সংরক্ষণ করুন</button>
-        </div>
-        <div class="row2">
-          <div class="field" style="flex:1;"><label data-i18n="date">তারিখ</label><input type="date" id="txDate"></div>
-          <div class="field" style="flex:1.4;"><label data-i18n="amt">পরিমাণ (৳)</label><input type="number" id="txAmount" placeholder="০"></div>
-        </div>
-        <div class="field">
-          <label data-i18n="kind">ধরন</label>
-          <div class="seg" id="txKindSeg" style="margin-bottom:0;">
-            <button type="button" data-kind="plus" class="on expense" data-i18n="iGave">আমি দিলাম</button>
-            <button type="button" data-kind="minus" class="income" data-i18n="iGot">আমি নিলাম</button>
-          </div>
-          <div class="hint" data-i18n="kindHint">"আমি দিলাম" = তার পাওনা বাড়বে · "আমি নিলাম" = ফেরত পেলাম বা তার থেকে নিলাম</div>
-        </div>
-        <div class="row2">
-          <div class="field"><label data-i18n="txNote">নোট (ঐচ্ছিক)</label><input type="text" id="txNote" data-i18n-ph="txNotePh" placeholder="কারণ"></div>
-          <div class="field"><label data-i18n="dueDate">ফেরতের তারিখ (ঐচ্ছিক)</label><input type="date" id="txDue"></div>
-        </div>
-        <button class="btn" id="addTxBtn" data-i18n="saveTx">লেনদেন সংরক্ষণ করুন</button>
-        <div class="hint" data-i18n="txHint">ফেরতের তারিখ দিলে রিমাইন্ডার তালিকায় দেখাবে এবং ক্যালেন্ডারে যোগ করার অপশন পাবেন।</div>
-      </div>
+      <div class="dk-top"><input type="search" id="dkSearch" placeholder="🔍 খোঁজ"><button type="button" class="dk-round" id="dkFilterBtn" aria-label="ফিল্টার">⚙</button><button type="button" class="dk-round" id="dkDownload" aria-label="ডাউনলোড">⤓</button></div>
+      <div class="quick-chips" id="dkFilters" hidden><button type="button" class="chip on" data-f="all">সব</button><button type="button" class="chip" data-f="get">পাবো</button><button type="button" class="chip" data-f="give">দেবো</button><button type="button" class="chip" data-f="customer">কাস্টমার</button><button type="button" class="chip" data-f="supplier">সাপ্লায়ার</button></div>
+      <div class="dk-line"><span id="dkCount"></span><span><span class="dk-r">পাবো</span> / <span class="dk-g">দেবো</span></span></div>
+      <div id="personList"></div>
+      <button type="button" class="dk-new" id="dkNew">👤+ নতুন কাস্টমার/সাপ্লায়ার</button>
     </section>
 
     <!-- NOTES -->
@@ -458,6 +485,27 @@
         <button type="button" class="note-new-btn" id="noteNewBtn" title="+">✎</button>
       </div>
       <div id="notesList"></div>
+    </section>
+
+    <!-- AMAL -->
+    <section id="amal">
+      <div class="card">
+        <div class="seg" id="amTypeSeg">
+          <button type="button" data-am="good" class="on plain" data-i18n="amGood">আমল</button>
+          <button type="button" data-am="sin" data-i18n="amSin">গুনাহ যাচাই</button>
+        </div>
+        <h2><span class="dot"></span><span id="amTitle"></span></h2>
+        <div class="field"><label data-i18n="date">তারিখ</label><input type="date" id="amDate"></div>
+        <div class="hint" id="amHint" style="margin:0 0 6px;"></div>
+        <div id="amList"></div>
+        <div class="hint" id="amSummary"></div>
+      </div>
+      <div class="card">
+        <h2><span class="dot"></span><span data-i18n="amMonth">মাসের ছক</span></h2>
+        <div class="am-scroll" id="amGrid"></div>
+        <div class="btn-row" style="margin-top:10px;"><button type="button" class="btn ghost small" id="amPdfBtn" data-i18n="pdfBtn">PDF সেভ করুন</button></div>
+        <div class="hint">ছকের ফরম্যাট: الداعي الي الله (Da'ee Ilallah)</div>
+      </div>
     </section>
 
     <!-- DASHBOARD -->
@@ -661,8 +709,8 @@
       </div>
 
       <div class="card danger-wrap">
-        <button type="button" class="dots-btn" id="dangerDotsBtn" title="...">⋮</button>
-        <div id="dangerZone" style="display:none;margin-top:12px;">
+        <h2><span class="dot"></span><span data-i18n="dangerB">সব ডেটা মুছে ফেলুন</span></h2>
+        <div id="dangerZone">
           <div class="btn-row"><button class="btn warn small" id="wipeBtn" data-i18n="dangerB">সব ডেটা মুছে ফেলুন</button></div>
           <div class="hint" data-i18n="dangerHint">এটি সব এন্ট্রি, ধার-দেনা, বাজেট, প্রোফাইল ও PIN মুছে দেবে। আগে ব্যাকআপ নিন!</div>
         </div>
@@ -778,22 +826,9 @@
 </div>
 
 <!-- ===== ব্যক্তির স্টেটমেন্ট + নোট PDF (প্রিন্ট) ===== -->
-<div id="personStatement">
-  <div class="report-head">
-    <h2 id="psTitle"></h2>
-    <div class="sub" id="psSub"></div>
-    <div class="print-only" id="psMeta"></div>
-  </div>
-  <table class="report-table">
-    <tbody id="psStats"></tbody>
-    <tfoot><tr><td id="psNetLbl"></td><td id="psNet"></td></tr></tfoot>
-  </table>
-  <h2 style="margin-top:20px;font-family:'Noto Serif Bengali',serif;font-size:16px;color:#0A3A2D;" id="psTxT"></h2>
-  <table class="report-table">
-    <thead><tr><th id="psThD"></th><th class="lt" id="psThN"></th><th id="psThT"></th><th id="psThA"></th></tr></thead>
-    <tbody id="psBody"></tbody>
-  </table>
-</div>
+<div class="dk" id="dk"></div>
+
+<div id="amalPrint"></div>
 
 <div id="printNote">
   <div class="report-head">
@@ -806,6 +841,10 @@
 <script>
 // ================= ভাষা অভিধান =================
 const STR={
+mAmal:['আমলনামা','Amal'],amGood:['আমল','Deeds'],amSin:['গুনাহ যাচাই','Sin check'],amMonth:['মাসের ছক','Monthly chart'],
+amGoodT:['নিজের হিসাব নিজেই রাখি','My daily account'],amSinT:['নিজেকে যাচাই করি','Self-check'],
+amGoodH:['যে আমল করেছেন সেটিতে চাপ দিন (✓)।','Tap what you did (✓).'],amSinH:['যে ভুল হয়ে গেছে সেটিতে চাপ দিন (✗)।','Tap what happened (✗).'],
+amDone:['আজকের আমল:','Done this day:'],amMarked:['চিহ্নিত:','Marked:'],
 appT:['হিসাব খাতা','Hisab Khata'],addNm:['নাম যোগ করুন','Add your name'],onHand:['বর্তমানে হাতে জমা','Currently in hand'],
 mEntry:['এন্ট্রি','Entry'],mList:['তালিকা','List'],mDebt:['ধার-দেনা','Debt'],mNote:['নোট','Notes'],mDash:['ড্যাশবোর্ড','Dashboard'],mAna:['বিশ্লেষণ','Analysis'],mRep:['রিপোর্ট','Report'],mSet:['সেটিংস','Settings'],
 newE:['নতুন এন্ট্রি','New Entry'],editE:['এন্ট্রি সম্পাদনা','Edit Entry'],
@@ -1168,6 +1207,7 @@ async function loadAll(){
   customExpCats = (await sget('customExpCats')) || [];
   customIncCats = (await sget('customIncCats')) || [];
   appDesc       = (await sget('desc'))          || DEFAULT_DESC;
+  amal          = (await sget('amal'))          || {};
 }
 
 function allExpCats(){ return CATEGORIES.concat(customExpCats); }
@@ -1263,8 +1303,8 @@ function renderAll(){
   renderHeaderBalance(); renderRecent(); renderFullList(); renderDailySummary(); renderCloseStatus();
   renderDashboard(); renderCategoryBreakdown(); renderBudgetList();
   renderPie(); renderBarChart(); renderReport();
-  renderPersons(); renderReminders(); renderDebtTotals();
-  renderNotes();
+  renderPersons();
+  renderNotes(); renderAmal();
 }
 
 // ================= ⋮ মেনু =================
@@ -1286,8 +1326,9 @@ function goTab(t_){
   if(t_==='analysis'){ renderPie(); renderBarChart(); }
   if(t_==='report'){ renderReport(); }
   if(t_==='list'){ renderFullList(); }
-  if(t_==='debt'){ renderPersons(); renderReminders(); renderDebtTotals(); }
+  if(t_==='debt'){ renderPersons(); }
   if(t_==='notes'){ renderNotes(); }
+  if(t_==='amal'){ renderAmal(); }
   if(t_==='settings'){ renderPinStatus(); renderNotePinStatus(); renderCustomCats(); renderDesc(); }
   if(t_==='entry'){ renderDailySummary(); renderCloseStatus(); }
   closeMenu();
@@ -1937,124 +1978,235 @@ document.getElementById('shPdf').addEventListener('click', ()=>{
   setTimeout(restore, 2000);
 });
 
-// ================= ধার-দেনা =================
+// ================= ধার-দেনা (খাতা) =================
+const L=(bn,en)=> LANG==='en'?en:bn;
+const dkEl=document.getElementById('dk');
+let dkFilter='all', dkPid=null, dkForm=null, dkShare=false, dkInfo=true;
+
 function personBalance(pid){
-  return debtTx.filter(t_=>t_.personId===pid).reduce((s,t_)=> s + (t_.kind==='plus'? t_.amount : -t_.amount), 0);
+  return Math.round(debtTx.filter(x=>x.personId===pid).reduce((s,x)=>s+(x.kind==='plus'?x.amount:-x.amount),0)*100)/100;
 }
-function renderDebtTotals(){
-  let owedToMe=0, iOwe=0;
-  debtPersons.forEach(p=>{
-    const b = personBalance(p.id);
-    if(b>0) owedToMe += b; else iOwe += -b;
+function money(n){ return toBn(Math.abs(n||0).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})); }
+const balWord=b=> b<0 ? L('দেবো','I owe') : L('পাবো','I get');
+const balCls=b=> b<0 ? 'dk-g' : 'dk-r';
+function ago(ts){
+  if(!ts) return '';
+  const s=Math.max(1,Math.floor((Date.now()-ts)/1000));
+  if(s<60) return toBn(s)+' '+L('সেকেন্ড','sec');
+  if(s<3600) return toBn(Math.floor(s/60))+' '+L('মিনিট','min');
+  if(s<86400) return toBn(Math.floor(s/3600))+' '+L('ঘণ্টা','hr');
+  return toBn(Math.floor(s/86400))+' '+L('দিন','days');
+}
+function clock(ts){ if(!ts) return ''; const d=new Date(ts), h=d.getHours(); return toBn((h%12||12)+':'+pad(d.getMinutes()))+' '+(h<12?'AM':'PM'); }
+function avatar(p){
+  if(p.photo) return '<img class="dk-av" src="'+p.photo+'">';
+  const ini=(p.name||'?').trim().split(/\s+/).slice(0,2).map(w=>Array.from(w)[0]).join('').toUpperCase();
+  return '<span class="dk-av">'+escapeHtml(ini)+'</span>';
+}
+function txOf(pid){ return debtTx.filter(x=>x.personId===pid).sort((a,b)=> a.date.localeCompare(b.date) || (a.ts||0)-(b.ts||0)); }
+
+// ---------- তালিকা ----------
+function shownPersons(){
+  const q=(document.getElementById('dkSearch').value||'').trim().toLowerCase();
+  const last=p=> txOf(p.id).reduce((m,x)=>Math.max(m,x.ts||0), p.createdAt||0);
+  return debtPersons.filter(p=>{
+    const b=personBalance(p.id), type=p.type||'customer';
+    if(dkFilter==='get' && !(b>0)) return false;
+    if(dkFilter==='give' && !(b<0)) return false;
+    if((dkFilter==='customer'||dkFilter==='supplier') && type!==dkFilter) return false;
+    return !q || (p.name+' '+(p.phone||'')).toLowerCase().includes(q);
+  }).sort((a,b)=>last(b)-last(a));
+}
+function renderPersons(){
+  const sup=debtPersons.filter(p=>p.type==='supplier').length;
+  document.getElementById('dkCount').textContent=L('কাস্টমার ','Customers ')+toBn(debtPersons.length-sup)+' / '+L('সাপ্লায়ার ','Suppliers ')+toBn(sup);
+  const list=shownPersons(), wrap=document.getElementById('personList');
+  wrap.innerHTML=list.length ? list.map(p=>{
+    const b=personBalance(p.id), tx=txOf(p.id);
+    const last=tx.reduce((m,x)=>Math.max(m,x.ts||0), p.createdAt||0);
+    return '<button type="button" class="dk-person" data-id="'+p.id+'">'+avatar(p)+'<span class="nm"><b>'+escapeHtml(p.name)+'</b><small>'+ago(last)+'</small></span><span class="'+balCls(b)+'">'+money(b)+'</span><span>›</span></button>';
+  }).join('') : '<div class="empty">'+L('কিছু পাওয়া যায়নি।','Nothing found.')+'</div>';
+  wrap.querySelectorAll('.dk-person').forEach(x=>x.addEventListener('click',()=>openEntry(x.dataset.id)));
+}
+document.getElementById('dkSearch').addEventListener('input',renderPersons);
+document.getElementById('dkFilterBtn').addEventListener('click',()=>{ const f=document.getElementById('dkFilters'); f.hidden=!f.hidden; });
+document.querySelectorAll('#dkFilters button').forEach(b=>b.addEventListener('click',()=>{
+  dkFilter=b.dataset.f;
+  document.querySelectorAll('#dkFilters button').forEach(x=>x.classList.toggle('on',x===b));
+  renderPersons();
+}));
+document.getElementById('dkDownload').addEventListener('click',()=>{
+  printHtml('<h2>'+L('পাবো / দেবো তালিকা','Balance list')+'</h2><table class="report-table"><thead><tr><th>'+L('নাম','Name')+'</th><th>'+L('পাবো','I get')+'</th><th>'+L('দেবো','I owe')+'</th></tr></thead><tbody>'+
+    shownPersons().map(p=>{ const b=personBalance(p.id); return '<tr><td>'+escapeHtml(p.name)+'</td><td>'+(b>0?money(b):'')+'</td><td>'+(b<0?money(b):'')+'</td></tr>'; }).join('')+'</tbody></table>');
+});
+function printHtml(html){
+  if(IS_WEBVIEW){ alert(t('aPdfApk')); return; }
+  const box=document.getElementById('amalPrint');
+  box.innerHTML='<style>@page{size:A4 portrait;margin:12mm}</style>'+html;
+  document.body.classList.add('print-amal');
+  const restore=()=>{ document.body.classList.remove('print-amal'); box.innerHTML=''; window.removeEventListener('afterprint',restore); };
+  window.addEventListener('afterprint',restore);
+  window.print();
+}
+
+// ---------- পূর্ণ পাতা ----------
+function dkShow(html){ dkEl.innerHTML=html; dkEl.classList.add('open'); dkEl.scrollTop=0; }
+function dkClose(){ dkEl.classList.remove('open'); dkEl.innerHTML=''; renderAll(); }
+function on(sel,fn,ev){ const e=dkEl.querySelector(sel); if(e) e.addEventListener(ev||'click',fn); }
+function head(p,sub,right){ return '<div class="dk-head"><button type="button" class="dk-back" aria-label="back">←</button>'+(p?avatar(p):'')+'<div class="nm"><b>'+escapeHtml(p?p.name:sub)+'</b>'+(p?'<small>'+sub+'</small>':'')+'</div>'+(right||'')+'</div>'; }
+
+// ---------- নতুন কাস্টমার/সাপ্লায়ার ----------
+document.getElementById('dkNew').addEventListener('click',()=>{
+  let type='customer', photo='';
+  dkShow(head(null,L('নতুন কাস্টমার/সাপ্লায়ার','New customer/supplier'))+'<div class="dk-pad"><div class="seg"><button type="button" data-ty="customer" class="on plain">'+L('কাস্টমার','Customer')+'</button><button type="button" data-ty="supplier">'+L('সাপ্লায়ার','Supplier')+'</button></div>'+
+    '<div class="field"><label>'+t('pName')+'</label><input type="text" id="dkName"></div><div class="field"><label>'+t('pPhone')+'</label><input type="tel" id="dkPhone"></div><div class="field"><label>'+t('pAddr')+'</label><input type="text" id="dkAddr"></div>'+
+    '<div class="field"><label>'+L('ছবি (ঐচ্ছিক)','Photo (optional)')+'</label><input type="file" id="dkFace" accept="image/*"></div><button type="button" class="dk-ok" id="dkSave">'+L('নিশ্চিত','Confirm')+'</button></div>');
+  on('.dk-back',dkClose);
+  dkEl.querySelectorAll('[data-ty]').forEach(b=>b.addEventListener('click',()=>{ type=b.dataset.ty; dkEl.querySelectorAll('[data-ty]').forEach(x=>x.className=x===b?'on plain':''); }));
+  on('#dkFace',e=>{ const f=e.target.files[0]; if(f) resizeImageFile(f,200,0.7,d=>{photo=d;}); },'change');
+  on('#dkSave',async ()=>{
+    const v=id=>dkEl.querySelector(id).value.trim();
+    if(!v('#dkName')){ alert(t('aPName')); return; }
+    const p={id:uid(),name:v('#dkName'),phone:v('#dkPhone'),address:v('#dkAddr'),photo,type,createdAt:Date.now()};
+    debtPersons.push(p); await saveDebt(); openEntry(p.id);
   });
-  document.getElementById('totalOwedToMe').textContent = fmt(owedToMe);
-  document.getElementById('totalIOwe').textContent = fmt(iOwe);
-}
-
-function refreshPersonSelect(){
-  const sel = document.getElementById('txPerson');
-  const cur = sel.value;
-  sel.innerHTML = debtPersons.map(p=>`<option value="${p.id}">${escapeHtml(p.name)}</option>`).join('')
-    + `<option value="__new__">${escapeHtml(t('newP'))}</option>`;
-  if(cur && debtPersons.some(p=>p.id===cur)) sel.value = cur;
-}
-document.getElementById('txPerson').addEventListener('change', ()=>{
-  const isNew = document.getElementById('txPerson').value==='__new__';
-  document.getElementById('newPersonFields').style.display = isNew ? 'block' : 'none';
 });
+async function saveDebt(){
+  const a=await sset('debtPersons',debtPersons), b=await sset('debtTx',debtTx);
+  if(!a||!b) alert(L('সেভ হয়নি। ফোনের স্টোরেজ ভরে থাকতে পারে।','Could not save. Storage may be full.'));
+}
 
-const newPersonFields = document.getElementById('newPersonFields');
-function openNewPersonForm(){
-  newPersonFields.style.display='block';
-  document.getElementById('txPerson').value='__new__';
-  setTimeout(()=>{ try{ document.getElementById('npName').focus(); }catch(e){} }, 100);
-  try{ newPersonFields.scrollIntoView({behavior:'smooth', block:'center'}); }catch(e){}
-}
-function closeNewPersonForm(){
-  newPersonFields.style.display='none';
-  clearNpFields();
-}
-document.getElementById('toggleNewPersonBtn').addEventListener('click', ()=>{
-  if(newPersonFields.style.display==='none'){ openNewPersonForm(); }
-  else{ closeNewPersonForm(); }
-});
-
-function clearNpFields(){
-  document.getElementById('npName').value='';
-  document.getElementById('npPhone').value='';
-  document.getElementById('npAddress').value='';
-  pendingNpPhoto = null;
-  replacePreview('npPhotoPreview', false, null, '?', 'preview');
-}
-document.getElementById('npPhotoInput').addEventListener('change', (e)=>{
-  const file = e.target.files[0];
-  if(!file) return;
-  resizeImageFile(file, 200, 0.7, (data)=>{
-    pendingNpPhoto = data;
-    replacePreview('npPhotoPreview', true, data, '', 'preview');
+// ---------- লেনদেন লেখা ----------
+function calc(str){
+  const tk=String(str).match(/\d*\.?\d+%?|[-+X÷]/g); if(!tk) return 0;
+  const num=s=> s.endsWith('%') ? parseFloat(s)/100 : parseFloat(s);
+  const terms=[]; let sign=1, cur=null, op=null;
+  tk.forEach(k=>{
+    if(k==='+'||k==='-'){ if(cur!==null) terms.push(sign*cur); sign=k==='-'?-1:1; cur=null; op=null; }
+    else if(k==='X'||k==='÷') op=k;
+    else { const n=num(k); cur = cur===null ? n : op==='÷' ? cur/n : cur*n; }
   });
-  e.target.value='';
-});
-document.getElementById('saveNewPersonBtn').addEventListener('click', async ()=>{
-  const name = document.getElementById('npName').value.trim();
-  if(!name){ alert(t('aPName')); return; }
-  const p = {
-    id: uid(), name,
-    phone: document.getElementById('npPhone').value.trim(),
-    address: document.getElementById('npAddress').value.trim(),
-    photo: pendingNpPhoto || ''
-  };
-  debtPersons.push(p);
-  await sset('debtPersons', debtPersons);
-  closeNewPersonForm();
-  refreshPersonSelect();
-  document.getElementById('txPerson').value = p.id;
-  renderPersons(); renderDebtTotals();
-  alert(t('aPAdded'));
-});
+  if(cur!==null) terms.push(sign*cur);
+  const r=terms.reduce((a,b)=>a+b,0);
+  return isFinite(r) ? Math.round(r*100)/100 : 0;
+}
+function openEntry(pid,editId){
+  const p=debtPersons.find(x=>x.id===pid); if(!p) return;
+  dkPid=pid;
+  const old=editId ? debtTx.find(x=>x.id===editId) : null;
+  dkForm={plus:'',minus:'',active:null,photo:old&&old.photo||'',msg:false,editId:editId||null};
+  if(old) dkForm[old.kind]=String(old.amount);
+  const b=personBalance(pid), tx=txOf(pid), last=tx.reduce((m,x)=>Math.max(m,x.ts||0),0);
+  const keys=['AC','%','÷','X','7','8','9','-','4','5','6','+','1','2','3','=','⌫','0','.'];
+  dkShow(head(p,p.phone?'📞 '+escapeHtml(p.phone):'', '<button type="button" class="dk-back" id="dkMore" aria-label="menu">⋮</button>')+
+    '<div id="dkMenu" class="dk-menu" hidden><button type="button" class="menu-item" id="dkEditP">✎ '+L('সম্পাদনা','Edit')+'</button><button type="button" class="menu-item" id="dkDelP">🗑 '+t('del')+'</button></div>'+
+    '<div class="dk-bar"><div><span>'+balWord(b)+'</span> <b class="'+balCls(b)+'">৳ '+money(b)+'</b>'+(last?'<small>('+ago(last)+' '+L('আগে','ago')+')</small>':'')+'</div><button type="button" class="dk-pill" id="dkReport">☰ '+L('রিপোর্ট','Report')+'</button></div>'+
+    '<div class="dk-pad"><div class="row2"><label class="dk-amt">'+L('দিলাম/বেচা','Gave/Sold')+'<input readonly inputmode="none" data-k="plus" placeholder="৳" value="'+dkForm.plus+'"></label><label class="dk-amt">'+L('পেলাম','Got')+'<input readonly inputmode="none" data-k="minus" placeholder="৳" value="'+dkForm.minus+'"></label></div>'+
+    '<div class="field"><input type="text" id="dkNote" placeholder="'+L('বিবরণ','Description')+'" value="'+escapeHtml(old&&old.note||'')+'"></div>'+
+    '<div class="dk-chips"><label class="dk-pill">📅 <input type="date" id="dkDate" value="'+(old?old.date:todayStr())+'"></label><label class="dk-pill">'+L('মেসেজ','Message')+' <input type="checkbox" id="dkMsg"></label><label class="dk-pill">📷 '+L('ছবি','Photo')+'<input type="file" id="dkPic" accept="image/*" hidden></label></div>'+
+    '<div id="dkPicBox">'+(dkForm.photo?'<img class="dk-thumb" src="'+dkForm.photo+'">':'')+'</div>'+
+    '<button type="button" class="dk-ok" id="dkOk" disabled>'+L('নিশ্চিত','Confirm')+'</button></div>'+
+    '<div class="dk-keys" id="dkKeys" hidden>'+keys.map(k=>'<button type="button" data-key="'+k+'" class="'+(k==='+'?'tall':k==='='?'eq':'')+'">'+k+'</button>').join('')+'</div>');
+  const inputs=dkEl.querySelectorAll('.dk-amt input'), ok=dkEl.querySelector('#dkOk');
+  const refresh=()=>{ inputs.forEach(i=>i.value=dkForm[i.dataset.k]); ok.disabled=!(calc(dkForm.plus)>0||calc(dkForm.minus)>0); };
+  inputs.forEach(i=>i.addEventListener('focus',()=>{ dkForm.active=i.dataset.k; dkEl.querySelector('#dkKeys').hidden=false; }));
+  on('#dkNote',()=>{ dkEl.querySelector('#dkKeys').hidden=true; },'focus');
+  dkEl.querySelectorAll('[data-key]').forEach(b=>b.addEventListener('click',()=>{
+    const k=dkForm.active, key=b.dataset.key; if(!k) return;
+    if(key==='AC') dkForm[k]='';
+    else if(key==='⌫') dkForm[k]=dkForm[k].slice(0,-1);
+    else if(key==='=') dkForm[k]=String(calc(dkForm[k])||'');
+    else dkForm[k]+=key;
+    refresh();
+  }));
+  refresh();
+  on('.dk-back',dkClose);
+  on('#dkMore',()=>{ const m=dkEl.querySelector('#dkMenu'); m.hidden=!m.hidden; });
+  on('#dkEditP',()=>{ dkEl.classList.remove('open'); openPersonModal(pid); });
+  on('#dkDelP',async ()=>{ if(!confirm(t('aDelP'))) return; debtPersons=debtPersons.filter(x=>x.id!==pid); debtTx=debtTx.filter(x=>x.personId!==pid); await saveDebt(); dkClose(); });
+  on('#dkReport',()=>openReport(pid));
+  on('#dkPic',e=>{ const f=e.target.files[0]; if(f) resizeImageFile(f,700,0.6,d=>{ dkForm.photo=d; dkEl.querySelector('#dkPicBox').innerHTML='<img class="dk-thumb" src="'+d+'">'; }); },'change');
+  on('#dkOk',()=>confirmEntry(p,old));
+}
+function confirmEntry(p,old){
+  const gave=calc(dkForm.plus), got=calc(dkForm.minus);
+  if(!(gave>0||got>0)) return;
+  dkEl.querySelector('#dkOk').disabled=true;
+  const base={ personId:p.id, date:dkEl.querySelector('#dkDate').value||todayStr(), note:dkEl.querySelector('#dkNote').value.trim(), photo:dkForm.photo, ts:old?old.ts:Date.now() };
+  const wantMsg=dkEl.querySelector('#dkMsg').checked;
+  const before=personBalance(p.id) - (old ? (old.kind==='plus'?old.amount:-old.amount) : 0);
+  if(old) debtTx=debtTx.filter(x=>x.id!==old.id);
+  if(gave>0) debtTx.push(Object.assign({id:uid(),kind:'plus',amount:gave},base));
+  if(got>0) debtTx.push(Object.assign({id:uid(),kind:'minus',amount:got},base));
+  saveDebt();
+  const msg=receiptText(p,gave,got);
+  showReceipt(p,before,gave,got,msg);
+  if(wantMsg){ if(p.phone) location.href=smsLink(p.phone,msg); else alert(t('noPhHint')); }
+}
 
-document.getElementById('txDate').value = todayStr();
-document.querySelectorAll('#txKindSeg button').forEach(b=>{
-  b.addEventListener('click', ()=>{
-    txKind = b.dataset.kind;
-    document.querySelectorAll('#txKindSeg button').forEach(x=>x.classList.remove('on'));
-    b.classList.add('on');
-  });
-});
+// ---------- রসিদ ও শেয়ার ----------
+function receiptText(p,gave,got){
+  const b=personBalance(p.id);
+  return p.name+'\n'+(gave?L('দিলাম: ','Gave: ')+money(gave)+'\n':'')+(got?L('পেলাম: ','Got: ')+money(got)+'\n':'')+L('বর্তমান ','Current ')+balWord(b)+': '+money(b)+(profile.name?'\n— '+profile.name:'');
+}
+function shareRow(p){
+  return '<div class="dk-share">'+(p.phone?'<button type="button" data-sh="sms">💬<br>'+L('এসএমএস','SMS')+'</button><button type="button" data-sh="wa">🟢<br>'+L('হোয়াটসঅ্যাপ','WhatsApp')+'</button>':'')+'<button type="button" data-sh="other">📨<br>'+L('মেসেঞ্জার','Messenger')+'</button></div>';
+}
+function bindShare(p,msg){
+  dkEl.querySelectorAll('[data-sh]').forEach(b=>b.addEventListener('click',async ()=>{
+    if(b.dataset.sh==='sms') location.href=smsLink(p.phone,msg);
+    else if(b.dataset.sh==='wa') window.open(waLink(p.phone,msg),'_blank');
+    else {
+      try{ if(navigator.share){ await navigator.share({text:msg}); return; } }catch(e){ if(e.name==='AbortError') return; }
+      alert(await copyText(msg) ? L('লেখাটা কপি হয়েছে — মেসেঞ্জারে পেস্ট করুন।','Copied. Paste it in Messenger.') : t('aCpFail'));
+    }
+  }));
+}
+function showReceipt(p,before,gave,got,msg){
+  const after=personBalance(p.id);
+  const row=(a,v,c)=>'<div class="dk-line"><span>'+a+'</span><span class="'+c+'">'+money(v)+'</span></div>';
+  dkShow('<div class="dk-head" style="justify-content:flex-end;border:0;"><button type="button" class="dk-back" id="dkX" aria-label="close">✕</button></div><div class="dk-pad"><div class="dk-receipt"><div class="dk-tick">✓</div><h3>'+L('লেনদেনটি রেকর্ড করা হয়েছে।','Transaction recorded.')+'</h3>'+
+    '<div class="dk-line" style="justify-content:flex-start;gap:10px;">'+avatar(p)+'<span>'+escapeHtml(p.name)+'<br><small>'+escapeHtml(p.phone||'')+'</small></span></div>'+
+    row(L('পূর্বের ','Previous ')+balWord(before),before,balCls(before))+row(L('দিলাম','Gave'),gave,'dk-r')+row(L('পেলাম','Got'),got,'dk-g')+'<hr>'+row(L('বর্তমান ','Current ')+balWord(after),after,balCls(after))+
+    '</div><p style="text-align:center;margin-top:28px;">'+L('লেনদেন রেকর্ড শেয়ার করি','Share this record')+'</p>'+shareRow(p)+'</div>');
+  on('#dkX',dkClose); bindShare(p,msg);
+}
 
-document.getElementById('addTxBtn').addEventListener('click', async ()=>{
-  let personId = document.getElementById('txPerson').value;
-  if(personId==='__new__'){
-    const name = document.getElementById('npName').value.trim();
-    if(!name){ alert(t('aNewPN')); return; }
-    const p = {
-      id: uid(), name,
-      phone: document.getElementById('npPhone').value.trim(),
-      address: document.getElementById('npAddress').value.trim(),
-      photo: pendingNpPhoto || ''
-    };
-    debtPersons.push(p);
-    await sset('debtPersons', debtPersons);
-    closeNewPersonForm();
-    refreshPersonSelect();
-    document.getElementById('txPerson').value = p.id;
-    personId = p.id;
-    renderPersons();
-  }
-  if(!personId){ alert(t('aNoP')); return; }
-  const date = document.getElementById('txDate').value || todayStr();
-  const amount = parseFloat(document.getElementById('txAmount').value);
-  const note = document.getElementById('txNote').value.trim();
-  const due = document.getElementById('txDue').value;
-  if(!amount || amount<=0){ alert(t('aAmt')); return; }
-  debtTx.push({id:uid(), personId, date, amount, kind:txKind, note, due});
-  await sset('debtTx', debtTx);
-  document.getElementById('txAmount').value='';
-  document.getElementById('txNote').value='';
-  document.getElementById('txDue').value='';
-  renderAll();
-});
-
+// ---------- রিপোর্ট ----------
+function reportRows(p){
+  let run=0;
+  const rows=txOf(p.id).map(x=>{ run+=x.kind==='plus'?x.amount:-x.amount; return {x,run:Math.round(run*100)/100}; }).reverse();
+  const tx=debtTx.filter(x=>x.personId===p.id);
+  const sum=k=>tx.filter(x=>x.kind===k).reduce((s,x)=>s+x.amount,0);
+  const body=rows.map(r=>'<tr data-tx="'+r.x.id+'"><td><b>'+bnDate(r.x.date)+'</b><small>'+clock(r.x.ts)+(r.x.note?'<br>'+escapeHtml(r.x.note):'')+(r.x.photo?' 📷':'')+'</small><span class="dk-chip '+balCls(r.run)+'">'+balWord(r.run)+' '+money(r.run)+'</span></td><td class="give">'+(r.x.kind==='plus'?'<span class="dk-r">'+money(r.x.amount)+'</span>':'')+'</td><td>'+(r.x.kind==='minus'?'<span class="dk-g">'+money(r.x.amount)+'</span>':'')+'</td></tr>').join('')+
+    (p.createdAt?'<tr><td><b>'+L('শুরু','Start')+'<br>'+bnDate(dayOf(p.createdAt))+'</b><small>'+clock(p.createdAt)+'</small></td><td class="give">'+money(0)+'</td><td></td></tr>':'');
+  return '<table class="dk-table"><thead><tr><th>'+L('লেনদেনের বিবরণ','Details')+'</th><th>'+L('দিলাম','Gave')+'</th><th>'+L('পেলাম','Got')+'</th></tr></thead><tbody>'+body+'</tbody><tfoot><tr><td>'+L('মোট','Total')+'</td><td class="give dk-r">'+money(sum('plus'))+'</td><td>'+money(sum('minus'))+'</td></tr></tfoot></table>';
+}
+function dayOf(ts){ const d=new Date(ts); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+function openReport(pid){
+  const p=debtPersons.find(x=>x.id===pid); if(!p) return;
+  const b=personBalance(pid);
+  const summary=p.name+'\n'+L('বর্তমান ','Current ')+balWord(b)+': '+money(b)+'\n'+txOf(pid).map(x=>bnDate(x.date)+' — '+(x.kind==='plus'?L('দিলাম ','gave '):L('পেলাম ','got '))+money(x.amount)).join('\n');
+  dkShow(head(p,balWord(b)+' <span class="'+balCls(b)+'">'+money(b)+'</span>','<button type="button" class="dk-pill" id="dkDl">⤓ '+L('ডাউনলোড','Download')+'</button>')+
+    '<div class="dk-pad"><button type="button" class="dk-pill dk-wide" id="dkRemind"'+(b>0?'':' disabled')+'>🔔 '+L('তাগাদা মেসেজ পাঠাই','Send reminder')+'</button>'+
+    (dkInfo?'<div class="dk-info"><span>ⓘ '+L('লেনদেন রেকর্ড এডিট/ডিলিট করতে লেনদেনের উপর ট্যাপ করুন।','Tap a transaction to edit or delete it.')+'</span><button type="button" id="dkInfoX" aria-label="close">✕</button></div>':'')+
+    '<label class="dk-line"><span>'+L('রিপোর্ট শেয়ার','Share report')+'</span><input type="checkbox" id="dkShareT"'+(dkShare?' checked':'')+'></label>'+(dkShare?shareRow(p):'')+reportRows(p)+'</div>');
+  on('.dk-back',()=>openEntry(pid));
+  on('#dkDl',()=>printHtml('<h2>'+escapeHtml(p.name)+'</h2><p>'+escapeHtml(p.phone||'')+' · '+balWord(b)+' '+money(b)+'</p>'+reportRows(p)));
+  on('#dkRemind',()=>{ const msg=personMessage(p,b); if(p.phone) window.open(waLink(p.phone,msg),'_blank'); else alert(t('noPhHint')); });
+  on('#dkInfoX',()=>{ dkInfo=false; openReport(pid); });
+  on('#dkShareT',e=>{ dkShare=e.target.checked; openReport(pid); },'change');
+  bindShare(p,summary);
+  dkEl.querySelectorAll('[data-tx]').forEach(r=>r.addEventListener('click',()=>openTx(r.dataset.tx)));
+}
+function openTx(id){
+  const x=debtTx.find(y=>y.id===id); if(!x) return;
+  dkShow(head(null,L('লেনদেন','Transaction'))+'<div class="dk-pad"><table class="dk-table"><thead><tr><th>'+L('বিবরণ','Details')+'</th><th>'+L('দিলাম','Gave')+'</th><th>'+L('পেলাম','Got')+'</th></tr></thead><tbody><tr><td>'+bnDate(x.date)+'<small>'+clock(x.ts)+(x.note?'<br>'+escapeHtml(x.note):'')+'</small></td><td class="give">'+(x.kind==='plus'?money(x.amount):'')+'</td><td>'+(x.kind==='minus'?money(x.amount):'')+'</td></tr></tbody></table>'+
+    (x.photo?'<img style="max-width:100%;margin-top:10px;" src="'+x.photo+'">':'')+'<div class="btn-row" style="margin-top:16px;"><button type="button" class="dk-pill" id="dkDel">🗑 '+L('ডিলিট','Delete')+'</button><button type="button" class="dk-pill" id="dkEdit">✎ '+L('এডিট','Edit')+'</button></div></div>');
+  on('.dk-back',()=>openReport(x.personId));
+  on('#dkDel',async ()=>{ if(!confirm(t('aDelTx'))) return; debtTx=debtTx.filter(y=>y.id!==id); await saveDebt(); openReport(x.personId); });
+  on('#dkEdit',()=>openEntry(x.personId,id));
+}
 function personMessage(p, bal){
   if(bal>0) return t('waHi')+' '+p.name+', '+t('waYouOwe')+' '+fmt(bal)+t('waTk')+' '+t('waFrom');
   if(bal<0) return t('waHi')+' '+p.name+', '+t('waIOwe')+' '+fmt(-bal)+t('waTk')+' '+t('waFrom');
@@ -2068,95 +2220,6 @@ function waLink(phone, msg){
 function smsLink(phone, msg){
   const n = (phone||'').replace(/[^\d+]/g,'');
   return 'sms:'+n+'?body='+encodeURIComponent(msg);
-}
-
-function renderPersons(){
-  refreshPersonSelect();
-  const wrap = document.getElementById('personList');
-  if(debtPersons.length===0){
-    wrap.innerHTML = '<div class="empty">'+escapeHtml(t('noPeople1'))+'<br>'+escapeHtml(t('noPeople2'))+'<br><button class="btn small" id="emptyAddPersonBtn" style="margin-top:12px;">'+escapeHtml(t('newP'))+'</button></div>';
-    const eb = document.getElementById('emptyAddPersonBtn');
-    if(eb) eb.addEventListener('click', openNewPersonForm);
-    return;
-  }
-  wrap.innerHTML = debtPersons.map(p=>{
-    const bal = personBalance(p.id);
-    const txs = debtTx.filter(x=>x.personId===p.id).sort((a,b)=>b.date.localeCompare(a.date));
-    const totalGiven = debtTx.filter(x=>x.personId===p.id && x.kind==='plus').reduce((s,x)=>s+x.amount,0);
-    const totalTaken = debtTx.filter(x=>x.personId===p.id && x.kind==='minus').reduce((s,x)=>s+x.amount,0);
-    const avatar = p.photo
-      ? `<img class="p-avatar" src="${p.photo}">`
-      : `<div class="p-avatar placeholder">${escapeHtml((p.name||'?').trim().charAt(0)||'?')}</div>`;
-    const metaBits = [p.phone, p.address].filter(Boolean).join(' · ');
-    const msg = personMessage(p, bal);
-    const contactBtns = p.phone ? `
-      <a class="btn small wa" target="_blank" rel="noopener" href="${waLink(p.phone,msg)}">WhatsApp</a>
-      <a class="btn small sms" href="${smsLink(p.phone,msg)}">SMS</a>` : '';
-    const stLbl = bal>0 ? t('get') : (bal<0 ? t('give') : t('zero'));
-    return `
-    <div class="person-card">
-      <div class="person-head" data-pid="${p.id}">
-        ${avatar}
-        <div class="p-info">
-          <div class="name">${escapeHtml(p.name)}</div>
-          ${metaBits? `<div class="pmeta">${escapeHtml(metaBits)}</div>`:''}
-        </div>
-        <span class="bal ${bal>=0?'pos':'neg'}">${escapeHtml(stLbl)}<br>${fmt(Math.abs(bal))}</span>
-      </div>
-      <div class="person-body" id="pbody-${p.id}">
-        <div class="p-actions">
-          ${contactBtns}
-          <button class="btn small ghost pdfPersonBtn" data-id="${p.id}">PDF</button>
-          <button class="btn small warn delPersonBtn" data-id="${p.id}">${escapeHtml(t('del'))}</button>
-        </div>
-        ${!p.phone? '<div class="hint" style="margin:0 0 6px;">'+escapeHtml(t('noPhHint'))+'</div>':''}
-        <div class="p-stats">
-          <div class="ps"><div class="k">${escapeHtml(t('stGave'))}</div><div class="v" style="color:var(--gold)">${fmt(totalGiven)}</div></div>
-          <div class="ps"><div class="k">${escapeHtml(t('stGot'))}</div><div class="v" style="color:var(--green-deep)">${fmt(totalTaken)}</div></div>
-          <div class="ps"><div class="k">${escapeHtml(t('stBal'))}</div><div class="v" style="color:${bal>=0?'var(--gold)':'var(--maroon)'}">${fmt(Math.abs(bal))}</div></div>
-        </div>
-        ${txs.length===0? '<div class="empty">'+escapeHtml(t('noTx'))+'</div>' : txs.map(x=>`
-          <div class="tx-row">
-            <div style="flex:1;min-width:0;">
-              <div>${x.kind==='plus'? escapeHtml(t('iGave')) : escapeHtml(t('iGot'))}${x.note? ' — '+escapeHtml(x.note):''}</div>
-              <div class="meta">${bnDate(x.date)}${x.due? ' · '+escapeHtml(t('calAdd'))+': '+bnDate(x.due) : ''}</div>
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;flex:0 0 auto;">
-              <span class="${x.kind==='plus'?'bal pos':'bal neg'}">${x.kind==='plus'?'+':'-'}${fmt(x.amount)}</span>
-              <button class="delTxBtn" data-id="${x.id}" style="background:none;border:none;color:#8b8163;font-size:14px;cursor:pointer;">✕</button>
-            </div>
-          </div>
-        `).join('')}
-      </div>
-    </div>`;
-  }).join('');
-
-  wrap.querySelectorAll('.person-head').forEach(h=>{
-    h.addEventListener('click', ()=>{
-      document.getElementById('pbody-'+h.dataset.pid).classList.toggle('open');
-    });
-  });
-  wrap.querySelectorAll('.delTxBtn').forEach(b=>{
-    b.addEventListener('click', async (e)=>{
-      e.stopPropagation();
-      if(!confirm(t('aDelTx'))) return;
-      debtTx = debtTx.filter(x=>x.id!==b.dataset.id);
-      await sset('debtTx', debtTx);
-      renderAll();
-    });
-  });
-  wrap.querySelectorAll('.pdfPersonBtn').forEach(b=>{
-    b.addEventListener('click', ()=> printPersonStatement(b.dataset.id) );
-  });
-  wrap.querySelectorAll('.delPersonBtn').forEach(b=>{
-    b.addEventListener('click', async ()=>{
-      if(!confirm(t('aDelP'))) return;
-      debtPersons = debtPersons.filter(p=>p.id!==b.dataset.id);
-      debtTx = debtTx.filter(x=>x.personId!==b.dataset.id);
-      await sset('debtPersons', debtPersons); await sset('debtTx', debtTx);
-      renderAll();
-    });
-  });
 }
 
 // ---------- ব্যক্তি সম্পাদনা মোডাল ----------
@@ -2199,98 +2262,76 @@ document.getElementById('pmSaveBtn').addEventListener('click', async ()=>{
 document.getElementById('pmCancelBtn').addEventListener('click', closePersonModal);
 personBackdrop.addEventListener('click', e=>{ if(e.target===personBackdrop) closePersonModal(); });
 
-// ---------- ব্যক্তির PDF স্টেটমেন্ট ----------
-function printPersonStatement(pid){
-  const p = debtPersons.find(x=>x.id===pid);
-  if(!p) return;
-  if(IS_WEBVIEW){ alert(t('aPdfApk')); return; }
-  const bal = personBalance(pid);
-  const txs = debtTx.filter(x=>x.personId===pid).sort((a,b)=>a.date.localeCompare(b.date));
-  const g = debtTx.filter(x=>x.personId===pid && x.kind==='plus').reduce((s,x)=>s+x.amount,0);
-  const k = debtTx.filter(x=>x.personId===pid && x.kind==='minus').reduce((s,x)=>s+x.amount,0);
-
-  document.getElementById('psTitle').textContent = t('psT') + ' — ' + p.name;
-  document.getElementById('psSub').textContent = [p.phone, p.address].filter(Boolean).join(' · ');
-  document.getElementById('psMeta').textContent =
-    t('metaName')+' '+(profile.name||'—')
-    + (profile.phone? ' · '+t('metaMob')+' '+profile.phone : '')
-    + ' · '+t('metaMade')+' '+bnDate(todayStr());
-
-  document.getElementById('psStats').innerHTML =
-    '<tr><td>'+escapeHtml(t('stGave'))+'</td><td>'+fmt(g)+'</td></tr>'+
-    '<tr><td>'+escapeHtml(t('stGot'))+'</td><td>'+fmt(k)+'</td></tr>';
-  document.getElementById('psNetLbl').textContent = t('stBal');
-  document.getElementById('psNet').textContent =
-    (bal>=0 ? t('get')+' '+fmt(Math.abs(bal)) : t('give')+' '+fmt(Math.abs(bal)));
-
-  document.getElementById('psTxT').textContent = t('psTxT');
-  document.getElementById('psThD').textContent = t('thDate');
-  document.getElementById('psThN').textContent = t('thDesc');
-  document.getElementById('psThT').textContent = t('thType');
-  document.getElementById('psThA').textContent = t('thAmt');
-
-  document.getElementById('psBody').innerHTML = txs.length===0
-    ? '<tr><td colspan="4" style="text-align:center;color:var(--ink-soft);">'+escapeHtml(t('noTx'))+'</td></tr>'
-    : txs.map(x=>'<tr><td>'+bnDate(x.date)+'</td><td class="lt">'+escapeHtml(x.note||'—')+'</td><td>'+(x.kind==='plus'? escapeHtml(t('iGave')) : escapeHtml(t('iGot')))+'</td><td style="color:'+(x.kind==='plus'?'var(--gold)':'var(--maroon)')+'">'+(x.kind==='plus'?'+':'-')+' '+fmt(x.amount)+'</td></tr>').join('');
-
-  document.body.classList.add('print-person');
-  const restore = ()=>{ document.body.classList.remove('print-person'); window.removeEventListener('afterprint', restore); };
-  window.addEventListener('afterprint', restore);
-  window.print();
-  setTimeout(restore, 2000);
+// ================= আমলনামা =================
+// [id, বাংলা, English, ধরন]  — id বদলাবেন না, সেভ করা ডেটা এর সাথে বাঁধা
+const AM_GOOD=[
+ ['s_fajr','ফজর','Fajr','s'],['s_zuhr','যোহর','Zuhr','s'],['s_asr','আসর','Asr','s'],['s_maghrib','মাগরিব','Maghrib','s'],['s_isha','এশা','Isha','s'],['s_tahajjud','তাহাজ্জুদ','Tahajjud','s'],['s_jumua','জুমার নামাজ (সাপ্তাহিক)','Jumu\'ah (weekly)','s'],
+ ['quran','কোরআন তিলাওয়াত','Quran recitation'],['quran_meaning','অর্থসহ কোরআন তিলাওয়াত','Quran with meaning'],['quran_learn','কোরআন শিক্ষা','Learning the Quran'],['hadith','হাদিস পাঠ ও জ্ঞান অর্জন','Reading and learning hadith'],['sadaqah','সাদাকাহ','Sadaqah'],['zikr','জিকির','Zikr'],['checklist','চেকলিস্ট দেখা ও লেখা','Review and fill checklist'],['expense','প্রতিদিনের খরচ লেখা','Record daily expenses']];
+const AM_SIN=[
+ ['purdah','বেপর্দা','Lapse in purdah'],['haram','হারাম কাজ (দেখা/শোনা/বলা/খাওয়া)','Haram (see/hear/say/eat)'],['pride','অহংকার','Pride'],['envy','হিংসা-বিদ্বেষ','Envy and hatred'],['riya','লোক দেখানো (রিয়া)','Showing off (riya)'],['parents','মা-বাবার অবাধ্যতা','Disobeying parents'],['kin','সম্পর্ক ছিন্ন করা','Cutting ties'],['misbehave','কারো সাথে দুর্ব্যবহার','Mistreating someone'],['anger','রাগ','Anger'],['leaving','আমল ছেড়ে দেওয়া','Abandoning good deeds'],['waste','অপচয়','Waste']];
+const isFriday=date=> new Date(date+'T12:00:00').getDay()===5;
+let amal={}, amType='good';
+const amItems=()=> amType==='good'?AM_GOOD:AM_SIN;
+const amName=it=> LANG==='en'?it[2]:it[1];
+const amDateEl=document.getElementById('amDate');
+amDateEl.value=todayStr();
+function amGet(date,id){ const m=amal[date.slice(0,7)]; return m&&m[id] ? (m[id][+date.slice(8)]||0) : 0; }
+async function amSet(date,id,v){
+  const mk=date.slice(0,7), d=+date.slice(8);
+  const m=amal[mk]||(amal[mk]={}), row=m[id]||(m[id]={});
+  if(v) row[d]=v; else delete row[d];
+  if(!(await sset('amal',amal))) alert(LANG==='en'?'Could not save. Storage may be full.':'সেভ হয়নি। ফোনের স্টোরেজ ভরে থাকতে পারে।');
+  renderAmal();
 }
-
-function icsDownload(title, dateStr, notes){
-  const dt = dateStr.replace(/-/g,'');
-  const ics = `BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//HisabKhata//BN
-BEGIN:VEVENT
-UID:${uid()}@hisabkhata
-DTSTART;VALUE=DATE:${dt}
-SUMMARY:${title}
-DESCRIPTION:${notes||''}
-BEGIN:VALARM
-TRIGGER:-PT9H
-ACTION:DISPLAY
-DESCRIPTION:${title}
-END:VALARM
-END:VEVENT
-END:VCALENDAR`;
-  const blob = new Blob([ics], {type:'text/calendar'});
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = 'reminder.ics';
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href), 1500);
+function amTable(month){
+  const p=month.split('-'), days=new Date(+p[0],+p[1],0).getDate(), m=amal[month]||{};
+  const nums=Array.from({length:days},(_,i)=>i+1);
+  return '<table class="am-table"><thead><tr><th class="nm">'+(LANG==='en'?'Amal':'আমল')+'</th>'+nums.map(d=>'<th>'+toBn(d)+'</th>').join('')+'</tr></thead><tbody>'+
+    amItems().map(it=>'<tr><td class="nm">'+escapeHtml(amName(it))+'</td>'+nums.map(d=>{
+      const day=month+'-'+pad(d), v=amGet(day,it[0]);
+      if(it[0]==='s_jumua' && !isFriday(day)) return '<td style="background:#e3e8ee"></td>';
+      if(!v) return '<td></td>';
+      return amType==='sin' ? '<td style="color:var(--maroon)">✗</td>' : '<td style="color:#128C5A">✓</td>';
+    }).join('')+'</tr>').join('')+'</tbody></table>';
 }
-
-function renderReminders(){
-  const today = todayStr();
-  const upcoming = debtTx.filter(x=>x.due).sort((a,b)=>a.due.localeCompare(b.due));
-  const area = document.getElementById('reminderArea');
-  if(upcoming.length===0){ area.innerHTML=''; return; }
-  area.innerHTML = `<div class="reminder-banner no-print">
-    <strong>${escapeHtml(t('remT'))}</strong>
-    ${upcoming.map(x=>{
-      const p = debtPersons.find(y=>y.id===x.personId);
-      const od = x.due < today;
-      return `<div class="r-item">
-        <span>${p?escapeHtml(p.name):'?'} — ${fmt(x.amount)} — ${bnDate(x.due)}${od?escapeHtml(t('overdue')):''}</span>
-        <button class="btn small ics-btn" data-id="${x.id}">${escapeHtml(t('calAdd'))}</button>
-      </div>`;
-    }).join('')}
-    <div class="hint">${escapeHtml(t('remHint'))}</div>
-  </div>`;
-  area.querySelectorAll('.ics-btn').forEach(b=>{
-    b.addEventListener('click', ()=>{
-      const x = debtTx.find(y=>y.id===b.dataset.id);
-      if(!x) return;
-      const p = debtPersons.find(y=>y.id===x.personId);
-      icsDownload((t('psT'))+': '+(p?p.name:''), x.due, x.note||'');
-    });
+function renderAmal(){
+  const date=amDateEl.value||todayStr();
+  amDateEl.max=todayStr();
+  document.getElementById('amTitle').textContent=t(amType==='good'?'amGoodT':'amSinT');
+  document.getElementById('amHint').textContent=t(amType==='good'?'amGoodH':'amSinH');
+  const list=document.getElementById('amList');
+  let html='', inSalah=false, count=0;
+  amItems().forEach(it=>{
+    if(it[0]==='s_jumua' && !isFriday(date)) return;
+    const salah=!!it[3], v=amGet(date,it[0]);
+    if(salah&&!inSalah) html+='<div class="am-group">'+(LANG==='en'?'Salah':'সালাত')+'</div>';
+    if(!salah&&inSalah) html+='<div class="am-group">'+(LANG==='en'?'Other':'অন্যান্য')+'</div>';
+    inSalah=salah;
+    {
+      if(v) count++;
+      html+='<button type="button" class="am-row '+(amType==='sin'?'sin ':'')+(v?'on':'')+'" data-id="'+it[0]+'" aria-pressed="'+!!v+'"><span class="nm">'+escapeHtml(amName(it))+'</span><span class="am-box">'+(v?(amType==='sin'?'✗':'✓'):'')+'</span></button>';
+    }
   });
+  list.innerHTML=html;
+  document.getElementById('amSummary').textContent=t(amType==='good'?'amDone':'amMarked')+' '+toBn(count)+(LANG==='en'?'':'টি');
+  list.querySelectorAll('button.am-row').forEach(b=>b.addEventListener('click',()=>amSet(date,b.dataset.id,amGet(date,b.dataset.id)?0:1)));
+  document.getElementById('amGrid').innerHTML=amTable(date.slice(0,7));
 }
+amDateEl.addEventListener('change',()=>{ if(!amDateEl.value||amDateEl.value>todayStr()) amDateEl.value=todayStr(); renderAmal(); });
+document.querySelectorAll('#amTypeSeg button').forEach(b=>b.addEventListener('click',()=>{
+  amType=b.dataset.am;
+  document.querySelectorAll('#amTypeSeg button').forEach(x=>x.className=x===b?'on plain':'');
+  renderAmal();
+}));
+document.getElementById('amPdfBtn').addEventListener('click',()=>{
+  if(IS_WEBVIEW){ alert(t('aPdfApk')); return; }
+  const month=(amDateEl.value||todayStr()).slice(0,7);
+  document.getElementById('amalPrint').innerHTML='<style>@page{size:A4 landscape;margin:8mm}</style><h2>'+escapeHtml(t(amType==='good'?'amGoodT':'amSinT'))+' — '+escapeHtml(monthLabel(month))+'</h2>'+amTable(month);
+  document.body.classList.add('print-amal');
+  const restore=()=>{ document.body.classList.remove('print-amal'); document.getElementById('amalPrint').innerHTML=''; window.removeEventListener('afterprint',restore); };
+  window.addEventListener('afterprint',restore);
+  window.print();
+});
 
 // ================= ড্যাশবোর্ড =================
 document.getElementById('dashMonth').value = monthStr();
@@ -2563,7 +2604,7 @@ document.getElementById('csvAllBtn').addEventListener('click', async ()=>{
 function backupPayload(){
   return {
     app:'hisab-khata', version:7, exportedAt:new Date().toISOString(),
-    data:{ expenses, incomes, debtPersons, debtTx, budgets, profile, customExpCats, customIncCats, notes:notesArr }
+    data:{ expenses, incomes, debtPersons, debtTx, budgets, profile, customExpCats, customIncCats, notes:notesArr, amal }
   };
 }
 function validBackup(d){
@@ -2583,6 +2624,7 @@ async function applyBackupData(d){
   await sset('budgets', budgets); await sset('profile', profile);
   await sset('customExpCats', customExpCats); await sset('customIncCats', customIncCats);
   await sset('notes', notesArr);
+  if(d.amal){ amal = d.amal; await sset('amal', amal); }
   populateCategory(); populateBudgetCat();
   updateCoverUI(); renderAll(); renderCustomCats();
 }
@@ -2660,7 +2702,7 @@ async function wipeStorage(){
   }catch(e){}
   try{
     if(window.storage){
-      const keys = ['expenses','incomes','debtPersons','debtTx','budgets','profile','pin','notepin','customExpCats','customIncCats','desc','lang','notes'];
+      const keys = ['expenses','incomes','debtPersons','debtTx','budgets','profile','pin','notepin','customExpCats','customIncCats','desc','lang','notes','amal'];
       if(window.storage.delete){
         for(const k of keys){ try{ await window.storage.delete(k,false); }catch(e2){} }
       }else if(window.storage.clear){
@@ -2671,10 +2713,6 @@ async function wipeStorage(){
   location.reload();
 }
 
-document.getElementById('dangerDotsBtn').addEventListener('click', ()=>{
-  const z = document.getElementById('dangerZone');
-  z.style.display = z.style.display==='none' ? 'block' : 'none';
-});
 document.getElementById('wipeBtn').addEventListener('click', ()=>{
   if(!confirm(t('w1'))) return;
   if(!confirm(t('w2'))) return;
@@ -2975,6 +3013,25 @@ function validateEntryUpdate(date, amount, cat, type, currentId){
 const monthCloseBtn = document.getElementById('monthCloseBtn'); if(monthCloseBtn) monthCloseBtn.addEventListener('click',openMonthClose);
 const confirmMonthCloseBtn = document.getElementById('confirmMonthCloseBtn'); if(confirmMonthCloseBtn) confirmMonthCloseBtn.addEventListener('click',confirmMonthClose);
 const cancelMonthCloseBtn = document.getElementById('cancelMonthCloseBtn'); if(cancelMonthCloseBtn) cancelMonthCloseBtn.addEventListener('click',closeMonthModal);
+
+// ================= সেটিংস বাটন =================
+document.querySelectorAll('#settings > .card').forEach(card=>{
+  const h=card.querySelector(':scope > h2'); if(!h) return;
+  card.classList.add('acc');
+  h.setAttribute('role','button'); h.tabIndex=0; h.setAttribute('aria-expanded','false');
+  const toggle=()=>h.setAttribute('aria-expanded', card.classList.toggle('open'));
+  h.addEventListener('click',toggle);
+  h.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } });
+});
+
+// ================= নতুন বছরের শুভেচ্ছা: ১–৭ জানুয়ারি ২০২৭ =================
+function showNewYear(){
+  const d=todayStr();
+  document.getElementById('nyBanner').hidden = !(d>='2027-01-01' && d<='2027-01-07');
+}
+showNewYear();
+setInterval(showNewYear, 30000);
+document.addEventListener('visibilitychange', showNewYear);
 
 // ================= শুরু =================
 (async function init(){
